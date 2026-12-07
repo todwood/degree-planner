@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 44" fill="none" width="278" height="44">
+  <!-- 15-degree shear gold accent box with DP monogram -->
+  <g transform="skewX(-15)">
+    <rect x="13" y="4" width="36" height="36" rx="4" fill="#B5A36A" />
+    <text x="31" y="29" font-family="'Obviously', 'Trade Gothic Next', 'Arial Black', sans-serif" font-weight="900" font-size="20" fill="#000000" text-anchor="middle" transform="skewX(15)">DP</text>
+  </g>
+  <!-- Wordmark -->
+  <text x="58" y="22" font-family="'Obviously', 'Trade Gothic Next', 'Arial Black', sans-serif" font-weight="800" font-size="19" fill="#FFFFFF" letter-spacing="1.2">DEGREE PLANNER</text>
+  <text x="58" y="37" font-family="'Trade Gothic Next', 'Trade Gothic', Arial, sans-serif" font-weight="600" font-size="10" fill="#B5A36A" letter-spacing="2.2">ACADEMIC ADVISING SYSTEM</text>
+</svg>
