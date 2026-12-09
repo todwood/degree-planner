@@ -3,10 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('dp_ui_preferences_v1');
+          var parsed = raw ? JSON.parse(raw) : null;
+          var mode = parsed && (parsed.themeMode === 'light' || parsed.themeMode === 'dark') ? parsed.themeMode : null;
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.setAttribute('content', mode || 'light dark');
+          if (mode) {
+            document.documentElement.setAttribute('data-theme', mode);
+          } else {
+            document.documentElement.removeAttribute('data-theme');
+          }
+        } catch (e) {}
+      })();
+    </script>
     <title>Degree Planner — Academic Advising System</title>
     <link rel="icon" type="image/svg+xml" href="./assets/logos/lu-icon.svg" />
-    <script type="module" crossorigin src="./assets/index-D9sIabC9.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BMsiuBL2.css">
+    <script type="module" crossorigin src="./assets/index-Cg0ZtdOB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D_oNPQGn.css">
   </head>
   <body class="bg-canvas text-primary">
     <div id="root"></div>
